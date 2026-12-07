@@ -1,8 +1,16 @@
 # SigAndSys - Systems Engineering Blog & Digital Garden
 
+A systems engineering notebook with searchable articles on DNS and software architecture, plus a separate tools directory. Articles and tool entries live in JSON files in this repo.
+
+## Preview
+
+Search the article library by typing a term such as `DNS` on the homepage.
+
 ![SigAndSys Homepage](https://github.com/user-attachments/assets/d670d10c-5040-4924-970b-7eea10598925)
 
-A sophisticated personal blog and knowledge base focused on systems engineering, signal processing, and practical software architecture. Built as a modern static website with dynamic content loading, real-time search, and a comprehensive tools collection.
+Open **Tools** to browse the directory.
+
+![Tools Page](https://github.com/user-attachments/assets/4788c739-460c-4670-bfb4-8410d0793ea9)
 
 ## 🎯 Project Overview
 
@@ -128,7 +136,7 @@ sigandsys/
 
 ### 2. Using the Search Feature
 
-![Search Example](https://github.com/user-attachments/assets/d670d10c-5040-4924-970b-7eea10598925)
+[See the homepage preview](#preview).
 
 - **Type "DNS"** → Instantly filters to DNS-related articles
 - **Search by tags** → Use terms like "monitoring", "devops", "practical"
@@ -137,7 +145,7 @@ sigandsys/
 
 ### 3. Exploring the Tools Collection
 
-![Tools Page](https://github.com/user-attachments/assets/4788c739-460c-4670-bfb4-8410d0793ea9)
+[See the tools preview](#preview).
 
 - **Category filtering** → Development, Monitoring, Design, Productivity
 - **Personal insights** → "How I use it" sections for each tool
