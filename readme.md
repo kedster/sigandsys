@@ -12,22 +12,22 @@ Open **Tools** to browse the directory.
 
 ![Tools Page](https://github.com/user-attachments/assets/4788c739-460c-4670-bfb4-8410d0793ea9)
 
-## 🎯 Project Overview
+## Project Overview
 
 SigAndSys is a high-performance static website designed for systems engineers and technical professionals. It combines the simplicity of static hosting with advanced features like dynamic article loading, real-time search, and a curated tools collection. The site serves as both a technical blog and a digital garden for sharing practical insights on building robust, scalable systems.
 
 ### Key Features
 
-- **⚡ Lightning Fast**: Static architecture with <0.02s page load times
-- **🔍 Real-time Search**: Instant filtering across 22+ articles by title, tags, or content
-- **📱 Responsive Design**: Optimized for desktop, tablet, and mobile devices
-- **🛠️ Tools Collection**: Curated list of development and systems engineering tools
-- **📝 Dynamic Content**: JSON-based article management with automatic loading
-- **🌙 Dark/Light Theme**: Toggle between themes with persistence
-- **📧 Newsletter Integration**: SendGrid-powered subscription system
-- **🏗️ Modern Architecture**: Cloudflare Pages + Workers deployment ready
+- **Lightning Fast**: Static architecture with <0.02s page load times
+- **Real-time Search**: Instant filtering across 22+ articles by title, tags, or content
+- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
+- **Tools Collection**: Curated list of development and systems engineering tools
+- **Dynamic Content**: JSON-based article management with automatic loading
+- **Dark/Light Theme**: Toggle between themes with persistence
+- **Newsletter Integration**: SendGrid-powered subscription system
+- **Modern Architecture**: Cloudflare Pages + Workers deployment ready
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -52,10 +52,10 @@ SigAndSys is a high-performance static website designed for systems engineers an
    Navigate to `http://localhost:8000/index.html`
 
 4. **Verify functionality**
-   - ✅ Articles load automatically (22 articles from JSON files)
-   - ✅ Search works in real-time
-   - ✅ Tools page displays 8+ curated tools
-   - ✅ Theme toggle functions correctly
+   - Articles load automatically (22 articles from JSON files)
+   - Search works in real-time
+   - Tools page displays 8+ curated tools
+   - Theme toggle functions correctly
 
 ### Production Deployment
 
@@ -71,11 +71,11 @@ cd backend && npm run deploy
 
 For detailed deployment instructions, see [CLOUDFLARE_DEPLOYMENT.md](CLOUDFLARE_DEPLOYMENT.md).
 
-## 📁 Project Architecture
+## Project Architecture
 
 ```
 sigandsys/
-├── 🏠 Frontend (Static Site)
+├── Frontend (Static Site)
 │   ├── index.html          # Homepage with article listings
 │   ├── tools.html          # Tools and resources page
 │   ├── archive.html        # Article archive
@@ -86,7 +86,7 @@ sigandsys/
 │   ├── tools.js            # Tools page functionality (~12KB)
 │   └── tools.json          # Tools data (validate with JSON.tool)
 │
-├── 📚 Content System
+├── Content System
 │   ├── articles/
 │   │   ├── manifest.json   # Article index and metadata
 │   │   ├── DNS.json        # Main article collection (~40KB, 20 articles)
@@ -94,19 +94,19 @@ sigandsys/
 │   │   └── sample2.json    # Individual articles
 │   └── Ads/                # Media assets (banners, sidebar, popups)
 │
-├── 🔧 Backend (Cloudflare Workers)
+├── Backend (Cloudflare Workers)
 │   ├── src/index.js        # API endpoints and newsletter integration
 │   ├── package.json        # Backend dependencies
 │   └── wrangler.toml       # Cloudflare Workers configuration
 │
-└── 📖 Documentation
+└── Documentation
     ├── QUICK_START.md      # Rapid deployment guide
     ├── CLOUDFLARE_DEPLOYMENT.md  # Comprehensive deployment
     ├── NEWSLETTER_SETUP.md # SendGrid integration
     └── TOOLS_README.md     # Tools page documentation
 ```
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Frontend
 - **HTML5** - Semantic markup with structured data
@@ -124,14 +124,14 @@ sigandsys/
 - **GitHub Actions** - Automated CI/CD pipeline
 - **Wrangler CLI** - Development and deployment tool
 
-## 🎮 Usage Examples
+## Usage Examples
 
 ### 1. Browsing Articles
 
 ```
-🏠 Homepage → Latest Posts → Real-time Search
-📱 Mobile-friendly → Responsive design → Fast loading
-🏷️ Topics → Filter by category → Discover content
+Homepage → Latest Posts → Real-time Search
+Mobile-friendly → Responsive design → Fast loading
+Topics → Filter by category → Discover content
 ```
 
 ### 2. Using the Search Feature
@@ -160,7 +160,7 @@ sigandsys/
 // Error handling for API unavailability
 ```
 
-## 🛠️ Development Guide
+## Development Guide
 
 ### Adding New Articles
 
@@ -195,8 +195,8 @@ sigandsys/
 
 4. **Validate JSON (Critical!)**
    ```bash
-   python3 -m json.tool articles/your-article.json > /dev/null && echo "✓ Valid" || echo "✗ Invalid"
-   python3 -m json.tool articles/manifest.json > /dev/null && echo "✓ Valid" || echo "✗ Invalid"
+   python3 -m json.tool articles/your-article.json > /dev/null && echo "Valid" || echo "Invalid"
+   python3 -m json.tool articles/manifest.json > /dev/null && echo "Valid" || echo "Invalid"
    ```
 
 ### Adding Tools
@@ -220,7 +220,7 @@ sigandsys/
 
 2. **Validate JSON**
    ```bash
-   python3 -m json.tool tools.json > /dev/null && echo "✓ Tools valid" || echo "✗ Tools invalid"
+   python3 -m json.tool tools.json > /dev/null && echo "Tools valid" || echo "Tools invalid"
    ```
 
 ### Customizing Styles
@@ -257,7 +257,7 @@ curl http://localhost:8000/articles/manifest.json  # Articles accessible
 # - Total site size: 576KB (highly optimized)
 ```
 
-## 🤝 Contributing
+## Contributing
 
 ### Prerequisites for Contributors
 
@@ -336,7 +336,7 @@ cd backend
 npm run dev
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -387,15 +387,15 @@ Article loading logs showing successful JSON parsing
 - **Search response**: <0.1 seconds
 - **Total site size**: 576KB (extremely lightweight)
 
-## 📈 Roadmap
+## Roadmap
 
 ### Current Phase (v1.0)
-- ✅ Static site with dynamic content loading
-- ✅ Real-time search functionality
-- ✅ Tools collection with filtering
-- ✅ Responsive design
-- ✅ Newsletter integration
-- ✅ Cloudflare deployment ready
+- Static site with dynamic content loading
+- Real-time search functionality
+- Tools collection with filtering
+- Responsive design
+- Newsletter integration
+- Cloudflare deployment ready
 
 ### Next Phase (v1.1)
 - [ ] **Database Integration**: D1 SQL database for articles
@@ -411,7 +411,7 @@ Article loading logs showing successful JSON parsing
 - [ ] **RSS/Atom Feeds**: Automatic feed generation
 - [ ] **PWA Features**: Offline reading, push notifications
 
-## 📚 Additional Resources
+## Additional Resources
 
 ### Documentation Files
 - **[QUICK_START.md](QUICK_START.md)** - Rapid deployment guide
@@ -425,7 +425,7 @@ Article loading logs showing successful JSON parsing
 - [Wrangler CLI Documentation](https://developers.cloudflare.com/workers/wrangler/)
 - [SendGrid API Documentation](https://docs.sendgrid.com/)
 
-## 🏆 Performance & Quality
+## Performance & Quality
 
 ### Site Metrics
 - **Performance**: All pages load in <0.02 seconds
@@ -440,13 +440,13 @@ Article loading logs showing successful JSON parsing
 - **Documentation**: Extensive inline and external documentation
 - **Maintainability**: Clean, readable code with consistent style
 
-## 📄 License
+## License
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
 ---
 
-**Built with ❤️ by [Seth Keddy](https://www.linkedin.com/in/seth-keddy/)**  
+**Built by [Seth Keddy](https://www.linkedin.com/in/seth-keddy/)**  
 Systems Engineer passionate about building robust, scalable systems and sharing practical knowledge.
 
 For questions, suggestions, or contributions, feel free to [open an issue](https://github.com/kedster/sigandsys/issues) or [start a discussion](https://github.com/kedster/sigandsys/discussions).
